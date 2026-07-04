@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"/>
+    <link rel="stylesheet" href="./css/demo.css" />
+    <title>Tính lương nhân viên</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="result">
+      <h1>Tính lương nhân viên</h1>
+      <form id="luongForm">
+        <p>
+          <label for="luongCB"> Lương cơ bản:</label>
+          <input type="number" id="luongCB" placeholder="Nhập lương cơ bản" />
+      </p>
+      <p>
+        <label for="soNgayLam">Số ngày làm việc:</label>
+        <input
+          type="number"
+          id="soNgayLam"
+          placeholder="Nhập số ngày làm việc"
+        />
+      </p>
+      <button id="btnTinhluong">Tính lương</button>
+    </form>
+    <p id="ketQua"></p>
+    <!-- Tính giá trị trung bình -->
+    <h1>Tính giá trị trung bình</h1>
+    <form id="trungBinhForm">
+      <p>
+        <label for="soThu1">Số thứ 1:</label>
+        <input type="number" id="soThu1" placeholder="Nhập số thứ 1" />
+      </p>
+      <p>
+        <label for="soThu2">Số thứ 2:</label>
+        <input type="number" id="soThu2" placeholder="Nhập số thứ 2" />
+      </p>
+      <p>
+        <label for="soThu3">Số thứ 3:</label>
+        <input type="number" id="soThu3" placeholder="Nhập số thứ 3" />
+      </p>
+      <p>
+        <label for="soThu4">Số thứ 4:</label>
+        <input type="number" id="soThu4" placeholder="Nhập số thứ 4" />
+      </p>
+      <p>
+        <label for="soThu5">Số thứ 5:</label>
+        <input type="number" id="soThu5" placeholder="Nhập số thứ 5" />
+      </p>
+      <button id="btnTinhTrungBinh" type="submit">
+        Tính giá trị trung bình
+      </button>
+    </form>
+
+    <p id="ketQuaTrungBinh"></p>
+    <!-- Quy đổi tiền -->
+    <h2>Quy đổi tiền</h2>
+    <form id="quyDoiForm">
+      <p>
+        <label for="soTienUSD">Số tiền USD:</label>
+        <input type="number" id="soTienUSD" placeholder="Nhập số tiền USD" />
+      </p>
+      <button id="btnQuyDoi" type="submit">Quy đổi sang VND</button>
+    </form>
+    <p id="ketQuaQuyDoi"></p>
+
+    <!-- tính diện tích -->
+    <h2>Tính diện tích , chu vi hình chữ nhật</h2>
+    <form id="hinhChuNhatForm">
+      <p>
+        <label for="chieuDai">Chiều dài:</label>
+        <input type="number" id="chieuDai" placeholder="Nhập chiều dài" />
+      </p>
+      <p>
+        <label for="chieuRong">Chiều rộng:</label>
+        <input type="number" id="chieuRong" placeholder="Nhập chiều rộng" />
+      </p>
+      <button id="btnTinhDienTich" type="submit">
+        Tính diện tích và chu vi
+      </button>
+    </form>
+    <p id="ketQuaHinhChuNhat"></p>
+
+    <!-- tính tổng 2 ký số -->
+    <h2>Tính tổng 2 ký số</h2>
+    <form id="tongKySoForm">
+      <p>
+        <label for="soKySo">Nhập số có 2 ký số:</label>
+        <input type="number" id="soKySo" placeholder="Nhập số có 2 ký số" />
+      </p>
+      <button id="btnTinhTongKySo" type="submit">Tính tổng 2 ký số</button>
+    </form>
+    <p id="ketQuaTongKySo"></p>
+    </div>
+    </div>
+    <script src="./JS/tinhTong.js"></script>
+    <script src="./JS/tinhLuong.js"></script>
+    <script src="./JS/Chuvi.js"></script>
+    <script src="./JS/quyDoi.js"></script>
+    <script src="./JS/tinhGtt.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
